@@ -1,0 +1,4 @@
+- No. of biological replicates.
+- Statistical analysis - FDR, p-value.
+- Designing the experiment.
+- Library prep and sequencing depth.
