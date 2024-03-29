@@ -1,0 +1,1 @@
+- map reads to reference genome.
