@@ -1,1 +1,0 @@
-- Read trimming for removal of low quality sequences, adapters etc.
