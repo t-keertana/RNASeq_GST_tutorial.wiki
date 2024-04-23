@@ -1,4 +1,5 @@
-Welcome to the RNASeq_GST_tutorial wiki! Here you'll find an overview and index for materials and files for this tutorial. 
+Welcome to the RNASeq_GST_tutorial wiki! Here you'll find an overview and index for materials and files for this tutorial. Here are the slides we used in the class for lecture: https://github.com/t-keertana/RNASeq_GST_tutorial/blob/main/GST_RNASeq_tutorial_2024.pdf
+
 
 The general pipeline we'll be using for the tutorial is illustrated here. In short, we'll attempt to cover the following topics which are broadly applicable to most RNAseq analyses. We'll be using a simplified and chopped up version of the data from this paper: 
 https://www.cell.com/current-biology/pdf/S0960-9822(22)01691-8.pdf
